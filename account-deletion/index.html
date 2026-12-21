@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account Deletion — PingPlan – Smart Scheduler</title>
+  <meta name="description" content="How to permanently delete your PingPlan – Smart Scheduler account and associated server data in-app or externally." />
+  <style>
+    :root {
+      --bg: #041510;
+      --card: #0a241b;
+      --card-soft: #0e2e23;
+      --border: #1d5642;
+      --text: #ecfdf5;
+      --muted: #a7f3d0;
+      --accent: #10b981;
+      --accent-dark: #042b1f;
+      --danger: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Bengali', sans-serif;
+      background: radial-gradient(circle at top, #0d3a2c 0%, var(--bg) 45%);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 20px 16px 56px;
+    }
+    main { max-width: 800px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .back-link {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .back-link:hover { color: #fff; }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--accent-dark);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+    }
+    .hero { background: linear-gradient(145deg, var(--card-soft), var(--card)); }
+    h1 { font-size: 1.72rem; margin: 0 0 8px; color: #fff; }
+    h2 { font-size: 1.15rem; margin: 0 0 10px; color: var(--muted); }
+    p, li { color: #d1fae5; font-size: 0.96rem; margin: 6px 0; }
+    ol, ul { padding-left: 20px; margin: 8px 0; }
+    .cta {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: var(--accent-dark);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .warn {
+      background: rgba(239, 68, 68, 0.14);
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      padding: 14px;
+      border-radius: 12px;
+      margin-top: 14px;
+    }
+    code {
+      background: rgba(255, 255, 255, 0.09);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+    a { color: #34d399; }
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+    footer {
+      text-align: center;
+      color: #86c9ae;
+      font-size: 0.86rem;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topbar">
+      <a class="back-link" href="../">← PingPlan Legal Home</a>
+      <div class="lang-switch" role="tablist" aria-label="Language Switch">
+        <button class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+        <button class="lang-btn" id="btn-bn" onclick="setLang('bn')">বাংলা</button>
+      </div>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="sec-en" class="lang-section active">
+      <section class="card hero">
+        <h1>Delete Account — PingPlan – Smart Scheduler</h1>
+        <p>Package: <code>com.pingplan.scheduler</code> • Developer: <strong>Md Jamrul Mia</strong></p>
+        <p>Support Email: <a href="mailto:freelancerjamrulmia@gmail.com">freelancerjamrulmia@gmail.com</a></p>
+      </section>
+
+      <section class="card">
+        <h2>Method 1: Instant In-App Deletion</h2>
+        <ol>
+          <li>Open <strong>PingPlan &ndash; Smart Scheduler</strong> on your Android phone.</li>
+          <li>Go to <strong>Settings &rarr; Account &amp; Sync</strong>.</li>
+          <li>Tap <strong>Delete Account Permanently</strong> and confirm.</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>Method 2: Request Deletion via Email (No App Required)</h2>
+        <p>If you have already uninstalled the app, send a deletion request from your registered Google/Gmail or Email address. Requests are processed within <strong>7 business days</strong>.</p>
+        <a class="cta" href="mailto:freelancerjamrulmia@gmail.com?subject=PingPlan%20Account%20Deletion%20Request&body=Please%20permanently%20delete%20my%20PingPlan%20account%20associated%20with%20this%20email.">Request Account Deletion via Email</a>
+      </section>
+
+      <section class="card">
+        <h2>What Is Deleted vs. Retained</h2>
+        <ul>
+          <li><strong>Permanently Deleted:</strong> Authentication user record, profile (name, email), active sessions, trial entitlement link, and installation registration records.</li>
+          <li><strong>Local Device Data:</strong> Offline schedules, notes, locked Vault, tasks, and ledger stay on your device unless cleared via <em>Delete All Local Data</em> or uninstalling the app.</li>
+          <li><strong>Billing &amp; Legal Records:</strong> Minimal pseudonymized Google Play <code>order_id</code> / refund audit logs without personal note content are retained strictly for statutory compliance and fraud prevention.</li>
+        </ul>
+        <div class="warn">
+          <strong>Subscription Reminder:</strong> Deleting your PingPlan account does <em>not</em> automatically cancel an active Google Play recurring subscription. Please cancel recurring billing in <strong>Google Play Store &rarr; Payments &amp; subscriptions</strong> first.
+        </div>
+      </section>
+    </div>
+
+    <!-- BANGLA -->
+    <div id="sec-bn" class="lang-section">
+      <section class="card hero">
+        <h1>অ্যাকাউন্ট ডিলিট — PingPlan – Smart Scheduler</h1>
+        <p>প্যাকেজ: <code>com.pingplan.scheduler</code> • ডেভেলপার: <strong>Md Jamrul Mia</strong></p>
+        <p>সাপোর্ট ইমেইল: <a href="mailto:freelancerjamrulmia@gmail.com">freelancerjamrulmia@gmail.com</a></p>
+      </section>
+
+      <section class="card">
+        <h2>পদ্ধতি ১: অ্যাপের ভেতর থেকে তাৎক্ষণিক ডিলিট</h2>
+        <ol>
+          <li>আপনার ফোনে <strong>PingPlan &ndash; Smart Scheduler</strong> অ্যাপটি খুলুন।</li>
+          <li><strong>Settings &rarr; Account &amp; Sync</strong>-এ যান।</li>
+          <li><strong>Delete Account Permanently</strong> বাটনে ট্যাপ করে নিশ্চিত করুন।</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>পদ্ধতি ২: ইমেইলের মাধ্যমে ডিলিট (অ্যাপ আনইনস্টল করলেও)</h2>
+        <p>অ্যাপটি ইতিমধ্যে আনইনস্টল করে থাকলে আপনার রেজিস্টার্ড Google/Gmail বা ইমেইল থেকে নিচের বাটনে ক্লিক করে রিকোয়েস্ট পাঠান। <strong>৭ কর্মদিবসের</strong> মধ্যে আপনার অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।</p>
+        <a class="cta" href="mailto:freelancerjamrulmia@gmail.com?subject=PingPlan%20Account%20Deletion%20Request&body=Please%20permanently%20delete%20my%20PingPlan%20account%20associated%20with%20this%20email.">ইমেইলে অ্যাকাউন্ট ডিলিট রিকোয়েস্ট পাঠান</a>
+      </section>
+
+      <section class="card">
+        <h2>কী কী ডিলিট হবে বনাম কী থাকবে</h2>
+        <ul>
+          <li><strong>স্থায়ীভাবে ডিলিট হবে:</strong> লগইন অ্যাকাউন্ট, প্রোফাইল (নাম, ইমেইল), সক্রিয় সেশন, ট্রায়াল এনটাইটেলমেন্ট লিংক এবং ইনস্টলেশন রেজিস্ট্রেশন।</li>
+          <li><strong>ফোনের লোকাল ডেটা:</strong> অফলাইন শিডিউল, নোট, ভল্ট, টাস্ক ও লেনদেন আপনার ফোনেই থাকে—<em>Delete All Local Data</em> দিলে বা অ্যাপ আনইনস্টল করলে মুছে যাবে।</li>
+          <li><strong>বিলিং ও আইনি রেকর্ড:</strong> কোনো ব্যক্তিগত নোট ছাড়াই শুধুমাত্র ছদ্মনামী Google Play <code>order_id</code> ও রিফান্ড অডিট লগ আইনি ও জালিয়াতি প্রতিরোধের স্বার্থে ন্যূনতম সময়ের জন্য রাখা হতে পারে।</li>
+        </ul>
+        <div class="warn">
+          <strong>সাবস্ক্রিপশন সতর্কতা:</strong> PingPlan অ্যাকাউন্ট ডিলিট করলে সক্রিয় Google Play রিকারিং সাবস্ক্রিপশন স্বয়ংক্রিয়ভাবে বাতিল হয় না। আগে <strong>Google Play Store &rarr; Payments &amp; subscriptions</strong> থেকে বাতিল করুন।
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <p>Package: <code>com.pingplan.scheduler</code> • <a href="../privacy-policy/">Privacy Policy</a> • <a href="../">Legal Home</a></p>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('sec-en').classList.toggle('active', lang === 'en');
+      document.getElementById('sec-bn').classList.toggle('active', lang === 'bn');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-bn').classList.toggle('active', lang === 'bn');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
