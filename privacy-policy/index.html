@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PingPlan – Smart Scheduler</title>
+  <meta name="description" content="Official Privacy Policy for PingPlan – Smart Scheduler covering offline-first local storage, Supabase authentication, 7-day trial, Google Play Billing, AdMob UMP consent, and permissions." />
+  <style>
+    :root {
+      --bg: #041510;
+      --card: #0a241b;
+      --card-soft: #0e2e23;
+      --border: #1d5642;
+      --text: #ecfdf5;
+      --muted: #a7f3d0;
+      --accent: #10b981;
+      --accent-dark: #042b1f;
+      --warn: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Bengali', sans-serif;
+      background: radial-gradient(circle at top, #0d3a2c 0%, var(--bg) 45%);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 20px 16px 56px;
+    }
+    main { max-width: 840px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .back-link {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .back-link:hover { color: #fff; }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: var(--accent-dark);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+    }
+    .hero {
+      background: linear-gradient(145deg, var(--card-soft), var(--card));
+    }
+    h1 { font-size: 1.75rem; margin: 0 0 8px; color: #fff; }
+    h2 { font-size: 1.15rem; margin: 0 0 10px; color: var(--muted); }
+    p, li { color: #d1fae5; font-size: 0.96rem; margin: 6px 0; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    .meta { font-size: 0.88rem; color: var(--warn); font-weight: 600; }
+    .callout {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      font-size: 0.92rem;
+    }
+    a { color: #34d399; }
+    code {
+      background: rgba(255, 255, 255, 0.09);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+    footer {
+      text-align: center;
+      color: #86c9ae;
+      font-size: 0.86rem;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topbar">
+      <a class="back-link" href="../">← PingPlan Legal Home</a>
+      <div class="lang-switch" role="tablist" aria-label="Language Switch">
+        <button class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+        <button class="lang-btn" id="btn-bn" onclick="setLang('bn')">বাংলা</button>
+      </div>
+    </div>
+
+    <!-- ENGLISH VERSION -->
+    <div id="sec-en" class="lang-section active">
+      <section class="card hero">
+        <h1>Privacy Policy — PingPlan – Smart Scheduler</h1>
+        <p class="meta">Effective Date: December 21, 2026 • Package: <code>com.pingplan.scheduler</code></p>
+        <p>Developer: <strong>Md Jamrul Mia</strong> • Privacy Email: <a href="mailto:freelancerjamrulmia@gmail.com">freelancerjamrulmia@gmail.com</a></p>
+        <div class="callout">
+          <strong>Core Privacy Promise:</strong> PingPlan is built <strong>offline-first</strong>. Your personal notes, encrypted Vault items, schedules, reminders, tasks, ledger entries, and visiting cards are stored directly on your device—not sold or shared with advertisers.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>1. Local On-Device Storage &amp; Security</h2>
+        <p>PingPlan stores the following data locally on your Android device using Room SQLite and Android Keystore-backed AES-256-GCM encrypted preferences:</p>
+        <ul>
+          <li>Schedules, smart alarms, reminders, recycle bin (trash), tasks, and activity history.</li>
+          <li>Personal Notes (including rich formatting) and PIN/Password/Pattern/Biometric locked Vault notes.</li>
+          <li>Money ledger (payable/receivable) records, saved contacts, and scanned visiting cards.</li>
+          <li>Your optional Google Gemini API key (never uploaded to PingPlan servers).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>2. Account, Trial &amp; Billing Data (Supabase + Google Play)</h2>
+        <p>When you sign in or activate a subscription/trial, only minimal account and entitlement data is processed via our Supabase backend and Google Play:</p>
+        <ul>
+          <li><strong>Account Profile:</strong> User ID, email address, display name, and sign-in method (Google or Email OTP).</li>
+          <li><strong>7-Day Trial &amp; Plans:</strong> Authoritative UTC trial start/end dates, active plan state (<code>TRIAL_ACTIVE</code>, <code>FREE_ACTIVE</code>, <code>PREMIUM_ACTIVE</code>), and Google Play Billing verification tokens/order IDs.</li>
+          <li><strong>Security &amp; Anti-Abuse Signals:</strong> Random installation UUID, Android Keystore ECDSA public-key fingerprint, Google Play Integrity verdicts, and rate-limit audit logs. We <strong>never</strong> collect IMEI, hardware serial numbers, or MAC addresses.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Optional Device Permissions</h2>
+        <ul>
+          <li><strong>Notifications &amp; Exact Alarms:</strong> Deliver reminders, smart alarms, prayer alerts, and break notifications on time.</li>
+          <li><strong>Phone &amp; Contacts (Optional):</strong> Used only when you pick a contact or enable explicit consent-based one-time scheduled dialing. PingPlan does not upload your contact list or call history.</li>
+          <li><strong>Microphone &amp; Biometrics (Optional):</strong> Voice-to-text note/schedule dictation and on-device Vault unlocking. Audio is not stored on our servers.</li>
+          <li><strong>Location (Optional):</strong> Approximate coordinates used locally to calculate daily prayer times (you may also select a city manually without GPS).</li>
+          <li><strong>Display Over Other Apps &amp; Usage Access (Optional):</strong> Shows top status telemetry (date, active screen session, battery) and auto-hides over sensitive banking/payment apps.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Third-Party Services &amp; Advertising</h2>
+        <ul>
+          <li><strong>Google Gemini AI (Optional):</strong> Prompts are sent directly from your device to Google only when you add your own API key and tap Ask AI.</li>
+          <li><strong>Google AdMob &amp; UMP Consent:</strong> There are <strong>zero ads</strong> during the 7-day Trial or Paid Premium. On the Free tier, ads are requested only after valid Google UMP consent and are never shown inside Vault, Call Countdown, Ledger entry, Notifications, or Overlay windows.</li>
+          <li><strong>No Data Selling:</strong> PingPlan never sells your personal information to data brokers.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Data Export, Retention &amp; Account Deletion</h2>
+        <p>You can export a local JSON backup or clear all local device data anytime from <strong>Settings &rarr; Privacy &amp; Data</strong>. To permanently delete your server account and profile, use the in-app option or visit our <a href="../account-deletion/">Account Deletion Page</a>.</p>
+        <p>Minimal pseudonymized billing/refund reconciliation records may be retained strictly as required by Google Play and applicable tax/legal obligations.</p>
+      </section>
+    </div>
+
+    <!-- BANGLA VERSION -->
+    <div id="sec-bn" class="lang-section">
+      <section class="card hero">
+        <h1>প্রাইভেসি পলিসি — PingPlan – Smart Scheduler</h1>
+        <p class="meta">কার্যকর তারিখ: ২১ ডিসেম্বর ২০২৬ • প্যাকেজ: <code>com.pingplan.scheduler</code></p>
+        <p>ডেভেলপার: <strong>Md Jamrul Mia</strong> • যোগাযোগ: <a href="mailto:freelancerjamrulmia@gmail.com">freelancerjamrulmia@gmail.com</a></p>
+        <div class="callout">
+          <strong>মূল গোপনীয়তা অঙ্গীকার:</strong> PingPlan সম্পূর্ণ <strong>অফলাইন-ফার্স্ট</strong> অ্যাপ। আপনার পার্সোনাল নোট, লক করা ভল্ট, শিডিউল, রিমাইন্ডার, টাস্ক, লেনদেন ও ভিজিটিং কার্ড আপনার ফোনেই সংরক্ষিত থাকে—কোনো বিজ্ঞাপনদাতার কাছে বিক্রি বা শেয়ার করা হয় না।
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>১. ফোনের লোকাল স্টোরেজ ও নিরাপত্তা</h2>
+        <p>নিচের তথ্যগুলো Room SQLite এবং Android Keystore-ভিত্তিক AES-256-GCM এনক্রিপ্টেড স্টোরেজে শুধুমাত্র আপনার ফোনেই সংরক্ষিত থাকে:</p>
+        <ul>
+          <li>শিডিউল, স্মার্ট অ্যালার্ম, রিমাইন্ডার, ট্র্যাশ/ডিলিট তালিকা, টাস্ক এবং হিস্ট্রি।</li>
+          <li>পার্সোনাল নোট (বোল্ড, ইটালিক, বুলেট/নাম্বার ফরম্যাটিংসহ) ও পিন/পাসওয়ার্ড/প্যাটার্ন/ফিঙ্গারপ্রিন্ট লক করা ভল্ট নোট।</li>
+          <li>বাকি/লেনদেন হিসাব, বাছাইকৃত কনট্যাক্ট ও স্ক্যান করা ভিজিটিং কার্ড।</li>
+          <li>আপনার নিজস্ব Google Gemini API Key (এটি PingPlan সার্ভারে কখনো পাঠানো হয় না)।</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>২. অ্যাকাউন্ট, ট্রায়াল ও বিলিং ডেটা (Supabase + Google Play)</h2>
+        <p>আপনি লগইন করলে বা ট্রায়াল/প্রিমিয়াম নিলে শুধুমাত্র প্রয়োজনীয় অ্যাকাউন্ট ও প্ল্যান তথ্য আমাদের Supabase ব্যাকএন্ডে প্রক্রিয়াকরণ হয়:</p>
+        <ul>
+          <li><strong>অ্যাকাউন্ট প্রোফাইল:</strong> ইউজার আইডি, ইমেইল, নাম এবং লগইন মাধ্যম (Google বা Email OTP)।</li>
+          <li><strong>৭ দিনের ট্রায়াল ও প্ল্যান:</strong> UTC সময় অনুযায়ী ট্রায়ালের শুরু/শেষ তারিখ, বর্তমান প্ল্যান (<code>TRIAL_ACTIVE</code>, <code>FREE_ACTIVE</code>, <code>PREMIUM_ACTIVE</code>) এবং Google Play Billing ভেরিফিকেশন তথ্য।</li>
+          <li><strong>নিরাপত্তা ও অপব্যবহার রোধ:</strong> র‍্যান্ডম ইনস্টলেশন UUID, Keystore পাবলিক-কি ফিঙ্গারপ্রিন্ট ও Play Integrity যাচাইকরণ। আমরা কখনো IMEI, সিরিয়াল নাম্বার বা MAC অ্যাড্রেস সংগ্রহ করি না।</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>৩. ঐচ্ছিক পারমিশনসমূহ</h2>
+        <ul>
+          <li><strong>নোটিফিকেশন ও এক্সাক্ট অ্যালার্ম:</strong> সঠিক সময়ে রিমাইন্ডার, স্মার্ট অ্যালার্ম, নামাজের অ্যালার্ট ও স্ক্রিন টাইম ব্রেক সতর্কতা দিতে।</li>
+          <li><strong>ফোন ও কনট্যাক্ট (ঐচ্ছিক):</strong> শুধুমাত্র কনট্যাক্ট বাছাই ও আপনার সম্মতিতে এককালীন শিডিউল কলের জন্য। ফোনবুক বা কল লগ আপলোড করা হয় না।</li>
+          <li><strong>মাইক্রোফোন ও বায়োমেট্রিক (ঐচ্ছিক):</strong> ভয়েস টাইপিং ও ফোনের ফিঙ্গারপ্রিন্ট দিয়ে ভল্ট আনলকের জন্য।</li>
+          <li><strong>লোকেশন (ঐচ্ছিক):</strong> স্থানীয় নামাজের সময় নির্ণয়ের জন্য (চাইলে ম্যানুয়ালি শহর বাছাই করা যায়)।</li>
+          <li><strong>ওভারলে ও ইউসেজ অ্যাক্সেস (ঐচ্ছিক):</strong> স্ক্রিন টাইম ও স্ট্যাটাস বার তথ্য দেখাতে (ব্যাংকিং/পেমেন্ট অ্যাপে অটো-হাইড হয়)।</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>৪. থার্ড-পার্টি সেবা ও বিজ্ঞাপন</h2>
+        <ul>
+          <li><strong>Google Gemini AI (ঐচ্ছিক):</strong> শুধুমাত্র আপনি নিজস্ব API Key দিয়ে Ask AI ব্যবহার করলে আপনার ডিভাইস থেকে সরাসরি Google-এ রিকোয়েস্ট যায়।</li>
+          <li><strong>AdMob ও UMP কনসেন্ট:</strong> ৭ দিনের ট্রায়াল বা প্রিমিয়াম প্ল্যানে কোনো বিজ্ঞাপন নেই। ফ্রি প্ল্যানে শুধুমাত্র বৈধ UMP সম্মতির পর বিজ্ঞাপন দেখানো হয় এবং ভল্ট, কল কাউন্টডাউন, লেনদেন, নোটিফিকেশন বা ওভারলেতে কখনো বিজ্ঞাপন দেখানো হয় না।</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>৫. ডেটা এক্সপোর্ট, সংরক্ষণ ও অ্যাকাউন্ট ডিলিট</h2>
+        <p><strong>Settings &rarr; Privacy &amp; Data</strong> থেকে যেকোনো সময় আপনার লোকাল ডেটা JSON ব্যাকআপ নিতে বা মুছে ফেলতে পারবেন। স্থায়ীভাবে সার্ভার অ্যাকাউন্ট ডিলিট করতে অ্যাপের ভেতর থেকে অথবা আমাদের <a href="../account-deletion/">Account Deletion পেজ</a> ব্যবহার করুন।</p>
+      </section>
+    </div>
+
+    <footer>
+      <p>Package: <code>com.pingplan.scheduler</code> • <a href="../account-deletion/">Account Deletion</a> • <a href="../">Legal Home</a></p>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('sec-en').classList.toggle('active', lang === 'en');
+      document.getElementById('sec-bn').classList.toggle('active', lang === 'bn');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-bn').classList.toggle('active', lang === 'bn');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
